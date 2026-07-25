@@ -1,0 +1,12 @@
+<html>
+<head>
+<title>
+KL University
+</title>
+</head>
+<body>
+<h1>
+Welcome to kl university
+</h1>
+</body>
+</html>
