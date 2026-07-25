@@ -1,0 +1,12 @@
+<html>
+<head>
+<title>
+Manager page
+</title>
+</head>
+<body>
+<h1>
+Welcome to Manager dashboard
+</h1>
+</body>
+</html>
